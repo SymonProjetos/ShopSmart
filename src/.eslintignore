@@ -1,0 +1,11 @@
+node_modules/
+.expo/
+dist/
+build/
+assets/
+*.json
+*.png
+*.jpg
+*.jpeg
+*.svg
+telas/

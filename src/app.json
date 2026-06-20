@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "ShopSmart",
+    "slug": "shopsmart",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/LogoContorno.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/LogoContorno.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.shopsmart.app",
+      "buildNumber": "1",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.shopsmart.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/LogoContorno.png",
+        "backgroundColor": "#091e2d"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/LogoContorno.png",
+      "bundler": "metro",
+      "output": "single"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "2380f451-8b17-47e1-92b0-bc89327d84c8"
+      }
+    },
+    "owner": "shopsmartpuc",
+    "plugins": [
+      ["expo-web-browser"],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Permita que o ShopSmart acesse a câmera para tirar fotos de produtos."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Permita que o ShopSmart use sua localização para encontrar estabelecimentos próximos."
+        }
+      ]
+    ]
+  }
+}

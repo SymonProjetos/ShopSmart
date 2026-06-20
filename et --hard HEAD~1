@@ -1,0 +1,91 @@
+[33md5d3b74[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mluisa[m[33m, [m[1;31morigin/luisa[m[33m)[m feat: CRUD de gerenciamento de listas concluído
+[33maa29292[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32mmain[m[33m)[m Doc: update Diagrama de Classe
+[33m828d744[m Update 06-Template Padrão da Aplicação.md
+[33mf01bbaf[m Update 06-Template Padrão da Aplicação.md
+[33m120b93c[m Update 04-Projeto de Interface.md
+[33mc6f51e0[m Merge pull request #25 from ICEI-PUC-Minas-PMV-ADS/docs/issue-20-cadastro-estabelecimento
+[33m0ba15cd[m docs: atualiza documentação de funcionalidades com a tela de cadastro de estabelecimento (#20)
+[33m06603d2[m Merge pull request #24 from ICEI-PUC-Minas-PMV-ADS/docs/update-db-schema
+[33m2e4ac00[m fix: update db schema to match the figma's diagrams
+[33m6718e1f[m Merge pull request #23 from ICEI-PUC-Minas-PMV-ADS/feat/tela-cadastro-estabelecimento
+[33mc5321d7[m feat: adiciona tela de cadastro de estabelecimento (issue #20)
+[33mbeaebe1[m Merge pull request #22 from ICEI-PUC-Minas-PMV-ADS/docs-banco-de-dados-issue-09
+[33m5f5f58e[m docs: adicionar documentacao 05-arquitetura sobre banco de dados (Entidade-Relacionamento, Esquema Relacional, Modelo Físico)
+[33m2367aae[m Merge pull request #21 from ICEI-PUC-Minas-PMV-ADS/feat/ana-beatriz-screen
+[33maae3eed[m[33m ([m[1;31morigin/feat/ana-beatriz-screen[m[33m)[m feat: foi criada a tela de lista detalhada de mvp
+[33m4f3205f[m Doc: Diagrama de classe
+[33m7644f70[m fix: text adjustment
+[33m8908fc3[m docs: update functionality programming with Arthur and Symon delivery references
+[33m7717136[m Tela produto
+[33mbe17e55[m feat: establishment design
+[33me152c6f[m feat: add establishment details Expo screen in JavaScript
+[33m4e1f0ae[m Update functionality programming documentation
+[33mab81412[m Tela de Especificação de Produtos
+[33m081b2bd[m Pasta para entrega das telas, da primeira etapa
+[33me559fc0[m Update 02-Especificação do Projeto.md
+[33mc4cb35b[m Update RF-013 to RF-012 in project specification
+[33ma3b16fa[m Alterando matriz de rastreabilidade
+[33mae87a9c[m Alterando a matriz de rastreabilidade
+[33mcafdbdb[m Reorganize user stories in project specification
+[33m8bc98b9[m Change image source for Rastreabilidade matrix
+[33mcd3d133[m Incluindo novas histórias de usuário
+[33me49ab64[m Add new user stories for app features
+[33m9ebfc76[m Divisão de equipes
+[33mf62b1d0[m Update team and management sections in project spec
+[33m9b4106b[m Delete docs/img/DivisaoEquipes.png
+[33m1b61ed7[m Correção do gateway
+[33mfc4f5d2[m Update project specification with current and improved scenarios
+[33mf5c7ac7[m Processos Manuais
+[33m4ef7ae1[m Remove limits and improvement opportunities sections
+[33m24222a5[m Enhance team management section with visuals
+[33mfe4e2eb[m Divisao das equipes
+[33mab71dd1[m Atualização do Kanban 25-03
+[33m3092a13[m Reorganize functional requirements in project spec
+[33ma2293bb[m Update 05-Arquitetura da Solução.md
+[33m4355e51[m feat: setup eas and update docs
+[33ma889848[m Revise process names in project specification
+[33m77ae657[m Diagramas de Processos
+[33me7a1bf5[m docs: update hosting
+[33ma9f8be6[m docs: update technologies used
+[33mf0008df[m feat: setup eas
+[33mce84c57[m feat: setup eas
+[33m95353c3[m feat: setup eas
+[33m6733d18[m feat: implement initial expo project
+[33mfe7eeea[m Update engagement metric description in project spec
+[33me8c7632[m Fix formatting in Metodologia document
+[33mbaa5573[m Update 03-Metodologia.md
+[33mdb080d8[m Update project specification metrics in documentation
+[33m463a091[m Update 02-Especificação do Projeto.md
+[33m7e7416a[m Update 02-Especificação do Projeto.md
+[33m3c3bf95[m Update 02-Especificação do Projeto.md
+[33mbf2ce6c[m Update 02-Especificação do Projeto.md
+[33m1c63588[m Update 02-Especificação do Projeto.md
+[33m187d08a[m Update 02-Especificação do Projeto.md
+[33m18766b8[m Update 02-Especificação do Projeto.md
+[33md2c0b79[m Update 02-Especificação do Projeto.md
+[33m9437797[m Add Time Management section with Gantt chart
+[33mc8b0d43[m Enhance team management details with tools and methods
+[33m4c4a184[m Kanban Inicial
+[33m46b1d8b[m Update project specification by modifying time and budget sections
+[33mefb9582[m Tabelas
+[33mb2a517b[m Update requirement priorities to new format
+[33m3061e9e[m Revisei requisitos e adicione técnica de priorização
+[33me7d2770[m Update 01-Documentação de Contexto.md
+[33m842c7e5[m Update project specification with revised terms
+[33mdd7bb6d[m Update 01-Documentação de Contexto.md
+[33m63500d3[m Update 02-Especificação do Projeto.md
+[33m26f1452[m Add performance indicators to project specification
+[33m184e3b2[m Revise a seção de proposta e análise de situação atual
+[33m7a898df[m Update personas section in project specification
+[33m994adb3[m Refactor user stories table format for clarity
+[33ma2cea6f[m Enhance project specification with user personas
+[33mf808e12[m Personas
+[33mf08fe80[m Update 02- Especificação do Projeto
+[33me769320[m Update 02- Especificação do Projeto
+[33m7bc1863[m Update 02-Especificação do Projeto.md
+[33m73a66dd[m Update 01-Documentação de Contexto.md
+[33md0c43e9[m Inserção das informações de requisitos iniciais
+[33me67fc7b[m docs: update README
+[33m637a9f9[m[33m ([m[1;31morigin/main-backup-0[m[33m)[m docs: update README
+[33m97809b3[m docs: update README
+[33ma537463[m Initial commit

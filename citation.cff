@@ -1,0 +1,29 @@
+message: Please cite this software using these metadata.
+title: Shopsmart
+authors:
+  - family-names: Rodrigues de Araújo
+    given-names: Ana Beatriz
+  - family-names: Gomes Chagas
+    given-names: Arthur 
+  - family-names: Augusto
+    given-names: Érico 
+  - family-names: Parreira de Oliveira
+    given-names: Guilherme Henrique
+  - family-names: Reis Guimarães
+    given-names: Luísa Helena
+  - family-names: Silva Lima
+    given-names: Symon 
+  - name-suffix: Professor
+    affiliation: PUC Minas
+    family-names: dos Santos Machado
+    given-names: Will Ricardo
+keywords:
+  - aplicativo-movel
+  - comparador-de-precos
+  - supermercado
+  - economia-domestica
+  - consumo-consciente
+  - varejo-alimentar
+repository-code: https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2026-1-e3-proj-mov-t1-shopsmart
+version: 1.0.0
+date-released: 2026-05-31

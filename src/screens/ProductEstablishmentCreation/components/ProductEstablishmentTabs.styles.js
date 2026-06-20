@@ -1,0 +1,518 @@
+import { StyleSheet, Platform, StatusBar } from 'react-native';
+
+export const styles = StyleSheet.create({
+  containerPrincipal: {
+    flex: 1,
+    backgroundColor: '#FFFFFF',
+    paddingTop: Platform.OS === 'android' ? StatusBar.currentHeight : 20,
+  },
+  topHeader: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    paddingHorizontal: 20,
+    paddingTop: 15,
+    paddingBottom: 20,
+  },
+  botaoVoltar: {
+    width: 46,
+    height: 46,
+    backgroundColor: '#091e2d',
+    borderRadius: 14,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  seletorTipo: {
+    flexDirection: 'row',
+    borderRadius: 12,
+    backgroundColor: '#f1f3f5',
+    marginBottom: 20,
+    padding: 5,
+  },
+  botaoSeletor: {
+    flex: 1,
+    paddingVertical: 12,
+    alignItems: 'center',
+    justifyContent: 'center',
+    borderRadius: 10,
+  },
+  botaoSeletorAtivo: {
+    backgroundColor: '#fdb959',
+  },
+  botaoSeletorInativo: {
+    backgroundColor: 'transparent',
+  },
+  textoSeletor: {
+    fontSize: 15,
+    fontWeight: '800',
+  },
+  textoSeletorAtivo: {
+    color: '#091e2d',
+  },
+  textoSeletorInativo: {
+    color: '#7d8a94',
+  },
+  content: {
+    flex: 1,
+    backgroundColor: '#FFFFFF',
+    paddingHorizontal: 20,
+    paddingBottom: 30,
+  },
+
+  containerCampo: {
+    marginBottom: 18,
+  },
+  fieldGroup: {
+    marginBottom: 18,
+  },
+  rotulo: {
+    fontSize: 15,
+    fontWeight: '900',
+    color: '#091e2d',
+    marginBottom: 8,
+  },
+  fieldLabel: {
+    fontSize: 15,
+    fontWeight: '900',
+    color: '#091e2d',
+    marginBottom: 8,
+  },
+  searchLabel: {
+    fontSize: 15,
+    fontWeight: '900',
+    color: '#091e2d',
+    marginBottom: 8,
+  },
+  asteriscoObrigatorio: {
+    color: '#f44336',
+    fontWeight: 'bold',
+  },
+
+  entrada: {
+    backgroundColor: '#FFFFFF',
+    borderRadius: 12,
+    borderWidth: 1,
+    borderColor: '#e9ecef',
+    paddingHorizontal: 16,
+    paddingVertical: 14,
+    fontSize: 15,
+    color: '#091e2d',
+  },
+  input: {
+    backgroundColor: '#FFFFFF',
+    borderRadius: 12,
+    borderWidth: 1,
+    borderColor: '#e9ecef',
+    paddingHorizontal: 16,
+    paddingVertical: 14,
+    fontSize: 15,
+    color: '#091e2d',
+  },
+  searchInput: {
+    backgroundColor: '#f8f9fa',
+    borderRadius: 12,
+    borderWidth: 1,
+    borderColor: '#e9ecef',
+    paddingHorizontal: 16,
+    paddingVertical: 14,
+    fontSize: 15,
+    color: '#091e2d',
+  },
+  searchWrapper: {
+    marginBottom: 20,
+  },
+  searchContainer: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: '#FFFFFF',
+    borderWidth: 1,
+    borderColor: '#e9ecef',
+    borderRadius: 12,
+    paddingHorizontal: 15,
+    height: 52,
+    marginBottom: 20,
+  },
+
+  botaoDeUpload: {
+    height: 160,
+    backgroundColor: '#FFFFFF',
+    borderRadius: 12,
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginBottom: 20,
+  },
+  imagePlaceholder: {
+    height: 160,
+    backgroundColor: '#FFFFFf',
+    borderWidth: 1,
+    borderColor: '#e9ecef',
+    borderRadius: 12,
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginBottom: 20,
+  },
+  textoUpload: {
+    marginTop: 8,
+    color: '#091e2d',
+    fontSize: 14,
+    fontWeight: '700',
+  },
+  imageText: {
+    color: '#091e2d',
+    fontSize: 14,
+    fontWeight: '700',
+    marginTop: 8,
+  },
+  imagePreview: {
+    width: '100%',
+    height: '100%',
+    borderRadius: 12,
+  },
+  selectorWrapper: {
+    gap: 12,
+  },
+
+  selectorInput: {
+    backgroundColor: '#FFFFFF',
+    borderRadius: 12,
+    height: 52,
+    paddingHorizontal: 16,
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    borderWidth: 1,
+    borderColor: '#e9ecef',
+  },
+  selectorInputText: {
+    fontSize: 15,
+    fontWeight: '600',
+  },
+  placeholderText: {
+    color: '#8d959d',
+  },
+  selectedText: {
+    color: '#091e2d',
+  },
+  selectorIcon: {
+    color: '#091e2d',
+    fontSize: 18,
+  },
+  selectorOptions: {
+    backgroundColor: '#FFFFFF',
+    borderRadius: 12,
+    borderWidth: 1,
+    borderColor: '#e9ecef',
+    overflow: 'hidden',
+    marginTop: -4,
+    marginBottom: 10,
+  },
+  selectorOption: {
+    paddingVertical: 14,
+    paddingHorizontal: 16,
+    borderBottomWidth: 1,
+    borderBottomColor: '#f1f3f5',
+  },
+  selectorOptionText: {
+    color: '#091e2d',
+    fontSize: 15,
+  },
+
+  inputWithIcon: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: '#FFFFFF',
+    borderRadius: 12,
+    borderWidth: 1,
+    borderColor: '#e9ecef',
+    height: 52,
+    overflow: 'hidden',
+  },
+  inputWithIconText: {
+    flex: 1,
+    color: '#091e2d',
+    paddingHorizontal: 16,
+    height: '100%',
+  },
+  rightIconContainer: {
+    width: 52,
+    height: 52,
+    alignItems: 'center',
+    justifyContent: 'center',
+    backgroundColor: '#091e2d',
+  },
+
+  priceWrapper: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: '#FFFFFF',
+    borderRadius: 12,
+    borderWidth: 1,
+    borderColor: '#e9ecef',
+    paddingHorizontal: 16,
+    height: 52,
+  },
+  pricePrefix: {
+    color: '#091e2d',
+    fontWeight: '900',
+    marginRight: 12,
+    fontSize: 15,
+  },
+  priceInput: {
+    flex: 1,
+    color: '#091e2d',
+    paddingVertical: 14,
+    fontSize: 15,
+  },
+
+  containerHorarios: {
+    marginTop: 10,
+    backgroundColor: '#FFFFFF',
+    borderRadius: 12,
+    padding: 15,
+    marginBottom: 25,
+    borderWidth: 1,
+    borderColor: '#e9ecef',
+  },
+  containerDiasDaSemana: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    marginBottom: 15,
+    marginTop: 5,
+  },
+  indicadorDia: {
+    width: 36,
+    height: 36,
+    borderRadius: 18,
+    backgroundColor: '#E0E0E0',
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  textoDoDia: {
+    fontWeight: '900',
+    color: '#091e2d',
+  },
+  indicadorDiaAtivo: {
+    backgroundColor: '#091e2d',
+  },
+  textoDoDiaAtivo: {
+    color: '#FFFFFF',
+  },
+  indicadorDiaDesabilitado: {
+    backgroundColor: '#e9ecef',
+    opacity: 0.5,
+  },
+  textoDoDiaDesabilitado: {
+    color: '#ccc',
+  },
+  blocoHorario: {
+    marginBottom: 15,
+    backgroundColor: 'transparent',
+  },
+  cabecalhoBlocoHorario: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    marginBottom: 10,
+  },
+  removerBlocoTexto: {
+    color: '#f44336',
+    fontWeight: '900',
+    fontSize: 12,
+  },
+  containerSelecaoDeHorario: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    gap: 10,
+    marginBottom: 15,
+  },
+  seletorDeHorario: {
+    flex: 1,
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    backgroundColor: '#FFFFFF',
+    borderRadius: 12,
+    borderWidth: 1,
+    borderColor: '#e9ecef',
+    paddingHorizontal: 12,
+    paddingVertical: 14,
+  },
+  textoSeletorDeHorario: {
+    color: '#8d959d',
+    fontSize: 14,
+  },
+  textoSeletorDeHorarioAtivo: {
+    color: '#091e2d',
+    fontSize: 14,
+    fontWeight: '700',
+  },
+
+  modalOverlay: {
+    flex: 1,
+    backgroundColor: 'rgba(0, 0, 0, 0.4)',
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  modalContainerHorario: {
+    width: '85%',
+    backgroundColor: '#FFFFFF',
+    borderRadius: 15,
+    padding: 20,
+    maxHeight: '60%',
+  },
+  modalTituloHorario: {
+    fontSize: 16,
+    fontWeight: '900',
+    marginBottom: 15,
+    textAlign: 'center',
+    color: '#091e2d',
+  },
+  itemHorario: {
+    paddingVertical: 12,
+    borderBottomWidth: 1,
+    borderBottomColor: '#f1f3f5',
+    alignItems: 'center',
+  },
+  itemHorarioTexto: {
+    fontSize: 16,
+    color: '#091e2d',
+  },
+
+  botaoAdicionarHorasExtras: {
+    backgroundColor: '#ffcf51',
+    borderRadius: 10,
+    padding: 14,
+    alignItems: 'center',
+    marginBottom: 24,
+  },
+  textoAdicionarHorasExtras: {
+    color: '#091e2d',
+    fontWeight: '900',
+    fontSize: 14,
+  },
+  botaoRegistrar: {
+    borderRadius: 15,
+    paddingVertical: 16,
+    alignItems: 'center',
+    marginBottom: 40,
+  },
+  botaoRegistrarAtivo: {
+    backgroundColor: '#f3a537',
+  },
+  botaoRegistrarInativo: {
+    backgroundColor: '#555555',
+  },
+  textoBotaoRegistrar: {
+    color: '#FFFFFF',
+    fontWeight: '900',
+    fontSize: 16,
+  },
+  saveButton: {
+    backgroundColor: '#f3a537',
+    borderRadius: 15,
+    paddingVertical: 16,
+    alignItems: 'center',
+    marginBottom: 40,
+  },
+  saveButtonDisabled: {
+    backgroundColor: '#555555',
+  },
+  saveButtonText: {
+    color: '#FFFFFF',
+    fontWeight: '900',
+    fontSize: 16,
+  },
+
+  listHeader: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    marginBottom: 14,
+  },
+  listTitle: {
+    color: '#091e2d',
+    fontSize: 18,
+    fontWeight: '900',
+  },
+  listCounter: {
+    color: '#fdb959',
+    fontWeight: '900',
+  },
+  productCard: {
+    backgroundColor: '#FFFFFF',
+    borderRadius: 15,
+    padding: 16,
+    marginBottom: 12,
+    borderWidth: 1,
+    borderColor: '#e9ecef',
+  },
+  productRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    marginBottom: 12,
+  },
+  productImage: {
+    width: 72,
+    height: 72,
+    borderRadius: 12,
+    marginRight: 12,
+  },
+  productInfo: {
+    flex: 1,
+  },
+  productName: {
+    color: '#091e2d',
+    fontSize: 16,
+    fontWeight: '900',
+    marginBottom: 4,
+  },
+  productMeta: {
+    color: '#7d8a94',
+    fontSize: 13,
+    marginBottom: 4,
+  },
+  productPrice: {
+    color: '#091e2d',
+    fontWeight: '900',
+  },
+  actionsRow: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    marginTop: 10,
+  },
+  actionButtons: {
+    flexDirection: 'row',
+    gap: 10,
+  },
+  actionButtonEdit: {
+    backgroundColor: '#FFFFFF',
+    paddingVertical: 8,
+    paddingHorizontal: 14,
+    borderRadius: 8,
+    borderWidth: 1,
+    borderColor: '#e9ecef',
+  },
+  actionButtonDelete: {
+    backgroundColor: '#f3a537',
+    paddingVertical: 8,
+    paddingHorizontal: 14,
+    borderRadius: 8,
+  },
+  actionText: {
+    color: '#091e2d',
+    fontWeight: '900',
+  },
+  botaoDev: {
+    marginBottom: 80,
+    alignItems: 'center',
+    padding: 10,
+    backgroundColor: '#ffffff',
+    borderRadius: 8,
+    borderWidth: 1,
+    borderColor: '#e9ecef',
+  },
+  textoBotaoDev: {
+    color: '#091e2d',
+    fontWeight: '800',
+  },
+});
